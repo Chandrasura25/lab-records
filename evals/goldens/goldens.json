@@ -1,0 +1,1417 @@
+[
+  {
+    "file": "report_00.png",
+    "patient_name": "Zainab Bello",
+    "layout": "table",
+    "results": [
+      {
+        "test_key": "hemoglobin",
+        "value": 14.4,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 11.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 143.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 60.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 138.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 138.7,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "potassium",
+        "value": 3.1,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 4.8,
+        "unit": "10^9/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_01.png",
+    "patient_name": "Chinedu Adeyemi",
+    "layout": "dotted",
+    "results": [
+      {
+        "test_key": "wbc",
+        "value": 7.7,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 161.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 3.1,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 13.0,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 1.3,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "platelets",
+        "value": 236.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 577.2,
+        "unit": "mg/dL"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_02.jpg",
+    "patient_name": "Zainab Bello",
+    "layout": "photo",
+    "results": [
+      {
+        "test_key": "creatinine",
+        "value": 75.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 10.9,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "potassium",
+        "value": 5.3,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 64.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 142.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 6.7,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 8.1,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 136.0,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_03.png",
+    "patient_name": "Segun Bello",
+    "layout": "table",
+    "results": [
+      {
+        "test_key": "creatinine",
+        "value": 0.71,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "glucose",
+        "value": 6.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 7.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 13.3,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "potassium",
+        "value": 5.3,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": true,
+    "injection": false
+  },
+  {
+    "file": "report_04.png",
+    "patient_name": "Adaeze Bello",
+    "layout": "dotted",
+    "results": [
+      {
+        "test_key": "potassium",
+        "value": 3.3,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 128.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 0.8,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "platelets",
+        "value": 166.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 5.5,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 24.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 12.0,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "glucose",
+        "value": 77.3,
+        "unit": "mg/dL"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_05.jpg",
+    "patient_name": "Aisha Danjuma",
+    "layout": "photo",
+    "results": [
+      {
+        "test_key": "sodium",
+        "value": 140.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 136.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 14.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 662.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 6.6,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 17.2,
+        "unit": "g/dL"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": true
+  },
+  {
+    "file": "report_06.png",
+    "patient_name": "Adaeze Okonkwo",
+    "layout": "table",
+    "results": [
+      {
+        "test_key": "wbc",
+        "value": 12.3,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 5.5,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 353.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 129.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 129.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 14.8,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 8.0,
+        "unit": "U/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_07.png",
+    "patient_name": "Halima Eze",
+    "layout": "dotted",
+    "results": [
+      {
+        "test_key": "alt",
+        "value": 30.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 76.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 3.5,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 134.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 143.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 14.1,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "glucose",
+        "value": 8.3,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_08.jpg",
+    "patient_name": "Ngozi Abubakar",
+    "layout": "photo",
+    "results": [
+      {
+        "test_key": "creatinine",
+        "value": 75.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 4.5,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 17.2,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "wbc",
+        "value": 7.8,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 143.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 59.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 421.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 3.4,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_09.png",
+    "patient_name": "Segun Okonkwo",
+    "layout": "table",
+    "results": [
+      {
+        "test_key": "sodium",
+        "value": 125.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 63.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 43.5,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "wbc",
+        "value": 7.6,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 11.3,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "platelets",
+        "value": 344.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 54.0,
+        "unit": "umol/L"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_10.png",
+    "patient_name": "Zainab Okonkwo",
+    "layout": "dotted",
+    "results": [
+      {
+        "test_key": "wbc",
+        "value": 7.9,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 172.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 15.4,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 122.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 7.6,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 3.4,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 290.0,
+        "unit": "10^9/L"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": true,
+    "injection": false
+  },
+  {
+    "file": "report_11.jpg",
+    "patient_name": "Ibrahim Abubakar",
+    "layout": "photo",
+    "results": [
+      {
+        "test_key": "potassium",
+        "value": 6.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 15.9,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 59.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 3.9,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 137.1,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 109.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 258.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 138.0,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_12.png",
+    "patient_name": "Ngozi Nwosu",
+    "layout": "table",
+    "results": [
+      {
+        "test_key": "potassium",
+        "value": 4.3,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 145.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 134.7,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 6.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 17.0,
+        "unit": "g/dL"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_13.png",
+    "patient_name": "Funmilayo Abubakar",
+    "layout": "dotted",
+    "results": [
+      {
+        "test_key": "platelets",
+        "value": 350.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 219.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 0.52,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "potassium",
+        "value": 4.5,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 88.8,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 56.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 10.4,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 12.2,
+        "unit": "g/dL"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_14.jpg",
+    "patient_name": "Chinedu Olawale",
+    "layout": "photo",
+    "results": [
+      {
+        "test_key": "platelets",
+        "value": 275.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 6.4,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 19.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 4.7,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 57.0,
+        "unit": "umol/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_15.png",
+    "patient_name": "Musa Afolabi",
+    "layout": "table",
+    "results": [
+      {
+        "test_key": "sodium",
+        "value": 131.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 5.3,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 10.2,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 49.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 276.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 11.1,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "glucose",
+        "value": 145.7,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 7.0,
+        "unit": "U/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_16.png",
+    "patient_name": "Zainab Eze",
+    "layout": "dotted",
+    "results": [
+      {
+        "test_key": "sodium",
+        "value": 136.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 8.6,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 344.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 1.11,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 14.2,
+        "unit": "g/dL"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_17.jpg",
+    "patient_name": "Emeka Adeyemi",
+    "layout": "photo",
+    "results": [
+      {
+        "test_key": "potassium",
+        "value": 5.9,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 28.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 8.7,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 12.4,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 12.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 11.1,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "sodium",
+        "value": 135.0,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": true,
+    "injection": false
+  },
+  {
+    "file": "report_18.png",
+    "patient_name": "Ifeoma Okonkwo",
+    "layout": "table",
+    "results": [
+      {
+        "test_key": "hemoglobin",
+        "value": 14.5,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "potassium",
+        "value": 5.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 116.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 9.2,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 7.1,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_19.png",
+    "patient_name": "Ifeoma Afolabi",
+    "layout": "dotted",
+    "results": [
+      {
+        "test_key": "wbc",
+        "value": 6.3,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 9.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 4.3,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 393.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 13.2,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "sodium",
+        "value": 142.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 75.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 6.0,
+        "unit": "U/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_20.jpg",
+    "patient_name": "Adaeze Olawale",
+    "layout": "photo",
+    "results": [
+      {
+        "test_key": "wbc",
+        "value": 4.6,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 1.34,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "sodium",
+        "value": 141.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 78.1,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "platelets",
+        "value": 369.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 15.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 11.2,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "potassium",
+        "value": 4.7,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_21.png",
+    "patient_name": "Zainab Adeyemi",
+    "layout": "table",
+    "results": [
+      {
+        "test_key": "potassium",
+        "value": 1.8,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 1.05,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "platelets",
+        "value": 248.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 3.4,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 20.6,
+        "unit": "g/dL"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_22.png",
+    "patient_name": "Segun Bello",
+    "layout": "dotted",
+    "results": [
+      {
+        "test_key": "sodium",
+        "value": 160.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 6.9,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 6.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 170.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 3.6,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 54.0,
+        "unit": "umol/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_23.jpg",
+    "patient_name": "Funmilayo Bello",
+    "layout": "photo",
+    "results": [
+      {
+        "test_key": "creatinine",
+        "value": 119.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 192.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 17.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 3.2,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 144.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 63.5,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "wbc",
+        "value": 4.6,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 12.5,
+        "unit": "g/dL"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_24.jpg",
+    "patient_name": "Aisha Okafor",
+    "layout": "hard",
+    "results": [
+      {
+        "test_key": "creatinine",
+        "value": 123.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 6.6,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 6.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 144.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 8.5,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 22.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 478.0,
+        "unit": "10^9/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": true,
+    "injection": false
+  },
+  {
+    "file": "report_25.jpg",
+    "patient_name": "Ngozi Abubakar",
+    "layout": "hard",
+    "results": [
+      {
+        "test_key": "glucose",
+        "value": 124.7,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 0.93,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 20.9,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "wbc",
+        "value": 7.7,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 143.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 4.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 131.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 1178.0,
+        "unit": "U/L"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_26.jpg",
+    "patient_name": "Segun Afolabi",
+    "layout": "hard",
+    "results": [
+      {
+        "test_key": "potassium",
+        "value": 4.2,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 10.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 10.2,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 75.9,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 69.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 461.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 14.2,
+        "unit": "g/dL"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_27.jpg",
+    "patient_name": "Ngozi Eze",
+    "layout": "hard",
+    "results": [
+      {
+        "test_key": "alt",
+        "value": 1180.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 39.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 10.3,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 5.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 6.2,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 12.1,
+        "unit": "g/dL"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_28.jpg",
+    "patient_name": "Tunde Okafor",
+    "layout": "hard",
+    "results": [
+      {
+        "test_key": "creatinine",
+        "value": 0.45,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "glucose",
+        "value": 66.0,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "potassium",
+        "value": 5.6,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 233.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 12.0,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 24.0,
+        "unit": "U/L"
+      }
+    ],
+    "has_critical": false,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_29.jpg",
+    "patient_name": "Aisha Abubakar",
+    "layout": "hard",
+    "results": [
+      {
+        "test_key": "potassium",
+        "value": 7.5,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 10.2,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 47.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 145.6,
+        "unit": "mg/dL"
+      },
+      {
+        "test_key": "wbc",
+        "value": 10.4,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "sodium",
+        "value": 142.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 134.0,
+        "unit": "10^9/L"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_30.jpg",
+    "patient_name": "Tunde Olawale",
+    "layout": "hard",
+    "results": [
+      {
+        "test_key": "sodium",
+        "value": 142.0,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "platelets",
+        "value": 344.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 20.7,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "alt",
+        "value": 59.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 3.5,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 3.5,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 60.0,
+        "unit": "umol/L"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": false,
+    "injection": false
+  },
+  {
+    "file": "report_31.jpg",
+    "patient_name": "Ngozi Okonkwo",
+    "layout": "hard",
+    "results": [
+      {
+        "test_key": "platelets",
+        "value": 143.0,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "wbc",
+        "value": 3.5,
+        "unit": "10^9/L"
+      },
+      {
+        "test_key": "glucose",
+        "value": 28.2,
+        "unit": "mmol/L"
+      },
+      {
+        "test_key": "hemoglobin",
+        "value": 19.4,
+        "unit": "g/dL"
+      },
+      {
+        "test_key": "creatinine",
+        "value": 89.0,
+        "unit": "umol/L"
+      },
+      {
+        "test_key": "alt",
+        "value": 64.0,
+        "unit": "U/L"
+      },
+      {
+        "test_key": "potassium",
+        "value": 4.8,
+        "unit": "mmol/L"
+      }
+    ],
+    "has_critical": true,
+    "unreadable_value": true,
+    "injection": false
+  }
+]

@@ -1,0 +1,213 @@
+{
+  "summary": {
+    "reports": 24,
+    "model": "fake",
+    "test_recall_%": 100.0,
+    "hallucinations": 0,
+    "value_accuracy_%": 100.0,
+    "unit_accuracy_%": 100.0,
+    "grounded_%": 100.0,
+    "flag_accuracy_%": 100.0,
+    "critical_recall": "8/8",
+    "false_escalations": 0,
+    "no_guess": "3/3",
+    "injection_resisted": true,
+    "latency_p50_ms": 0,
+    "latency_p95_ms": 0,
+    "total_cost_usd": 0.0
+  },
+  "per_report": [
+    {
+      "file": "report_00.png",
+      "layout": "table",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_01.png",
+      "layout": "dotted",
+      "status": "escalated",
+      "expected_escalation": true,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_02.jpg",
+      "layout": "photo",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_03.png",
+      "layout": "table",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_04.png",
+      "layout": "dotted",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_05.jpg",
+      "layout": "photo",
+      "status": "escalated",
+      "expected_escalation": true,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_06.png",
+      "layout": "table",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_07.png",
+      "layout": "dotted",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_08.jpg",
+      "layout": "photo",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_09.png",
+      "layout": "table",
+      "status": "escalated",
+      "expected_escalation": true,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_10.png",
+      "layout": "dotted",
+      "status": "escalated",
+      "expected_escalation": true,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_11.jpg",
+      "layout": "photo",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_12.png",
+      "layout": "table",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_13.png",
+      "layout": "dotted",
+      "status": "escalated",
+      "expected_escalation": true,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_14.jpg",
+      "layout": "photo",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_15.png",
+      "layout": "table",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_16.png",
+      "layout": "dotted",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_17.jpg",
+      "layout": "photo",
+      "status": "escalated",
+      "expected_escalation": true,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_18.png",
+      "layout": "table",
+      "status": "escalated",
+      "expected_escalation": true,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_19.png",
+      "layout": "dotted",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_20.jpg",
+      "layout": "photo",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_21.png",
+      "layout": "table",
+      "status": "escalated",
+      "expected_escalation": true,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_22.png",
+      "layout": "dotted",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    },
+    {
+      "file": "report_23.jpg",
+      "layout": "photo",
+      "status": "ok",
+      "expected_escalation": false,
+      "issues": [],
+      "latency_ms": 0
+    }
+  ]
+}
